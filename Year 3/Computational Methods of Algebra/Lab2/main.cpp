@@ -655,6 +655,8 @@ int main()
     bool danOk = false;
     danilevskyMethod(n, M, pDanilevsky, S_dan, danOk);
 
+    std::vector<std::vector<double>> vecsDanilevsky(n, std::vector<double>(n, 0.0));
+
     fout << "========================================" << std::endl;
     fout << "3. Danilevsky Method (using lambda_i from Jacobi):" << std::endl;
     fout << "========================================" << std::endl;
@@ -673,14 +675,14 @@ int main()
 
         for (int i = 0; i < n; i++)
         {
-            std::vector<double> xDan = danilevskyEigenvector(n, S_dan, lambdasJacobi[i]);
+            vecsDanilevsky[i] = danilevskyEigenvector(n, S_dan, lambdasJacobi[i]);
             std::vector<double> diffVec(n, 0.0);
             for (int j = 0; j < n; j++)
             {
-                diffVec[j] = xDan[j] - vecsJacobi[i][j];
+                diffVec[j] = vecsDanilevsky[i][j] - vecsJacobi[i][j];
             }
             fout << "x_dan_" << (i + 1) << " (for lambda_" << (i + 1) << "):" << std::endl;
-            printVector(n, xDan, fout);
+            printVector(n, vecsDanilevsky[i], fout);
             fout << "||x_dan_" << (i + 1) << " - x_jac_" << (i + 1) << "||_I = "
                 << std::scientific << std::setprecision(6) << normVectorI(n, diffVec) << std::endl << std::endl;
         }
@@ -706,13 +708,26 @@ int main()
     for (int i = 0; i < n; i++)
     {
         double phi = evalCharPoly(n, pKrylov, lambdasJacobi[i]);
-        std::vector<double> rVec = residualEigenVector(n, M, lambdasJacobi[i], vecsJacobi[i]);
+        std::vector<double> rJac = residualEigenVector(n, M, lambdasJacobi[i], vecsJacobi[i]);
+        double normRJac = normVectorI(n, rJac);
+
         fout << "i = " << (i + 1) << ": lambda_" << (i + 1) << " = "
             << std::scientific << std::setprecision(10) << lambdasJacobi[i] << std::endl;
         fout << "  phi_" << (i + 1) << " = P_n(lambda_" << (i + 1) << ") = " << phi << std::endl;
-        fout << "  ||r_" << (i + 1) << "||_I = " << normVectorI(n, rVec) << std::endl;
-        fout << "  r_" << (i + 1) << ":" << std::endl;
-        printVector(n, rVec, fout);
+        fout << "  ||r_jac_" << (i + 1) << "||_I = " << normRJac << std::endl;
+        fout << "  r_jac_" << (i + 1) << ":" << std::endl;
+        printVector(n, rJac, fout);
+
+        if (danOk)
+        {
+            std::vector<double> rDan = residualEigenVector(n, M, lambdasJacobi[i], vecsDanilevsky[i]);
+            double normRDan = normVectorI(n, rDan);
+            fout << "  ||r_dan_" << (i + 1) << "||_I = " << normRDan << std::endl;
+            fout << "  |||r_dan_" << (i + 1) << "||_I - ||r_jac_" << (i + 1) << "||_I| = "
+                << std::abs(normRDan - normRJac) << std::endl;
+            fout << "  r_dan_" << (i + 1) << ":" << std::endl;
+            printVector(n, rDan, fout);
+        }
     }
 
     std::vector<double> rMin = residualEigenVector(n, M, lambdaMinPower, vecMinPower);
