@@ -44,14 +44,14 @@ This laboratory work focuses on generating random samples from probability distr
 
 **Statistical Models**
 
-- Normal distribution with \(n=300\), \(\mu=0\), and \(\sigma^2=20\).
+- Normal distribution with $n=300$, $\mu=0$, and $\sigma^2=20$.
 - Gaussian mixture distribution with parameters:
-  - \(\mu_1=0\), \(\mu_2=6\)
-  - \(\sigma_1=1\), \(\sigma_2=0.5\)
-  - \(\varepsilon=0.45\)
-  - \(n=100\)
+  - $\mu_1=0$, $\mu_2=6$
+  - $\sigma_1=1$, $\sigma_2=0.5$
+  - $\varepsilon=0.45$
+  - $n=100$
 
-The significance level used for hypothesis testing is \(\alpha=0.05\).
+The significance level used for hypothesis testing is $\alpha=0.05$.
 
 **Technologies**
 
@@ -84,10 +84,10 @@ This laboratory work revisits the analysis of a two-component Gaussian mixture, 
 
 The experiment uses the same Gaussian mixture parameters as Lab 1:
 
-- \(\mu_1=0\), \(\mu_2=6\)
-- \(\sigma_1=1\), \(\sigma_2=0.5\)
-- \(\varepsilon=0.45\)
-- \(n=100\)
+- $\mu_1=0$, $\mu_2=6$
+- $\sigma_1=1$, $\sigma_2=0.5$
+- $\varepsilon=0.45$
+- $n=100$
 
 The core statistical algorithms are implemented using Python's standard library. The `scipy.special.gammainc` function is used only as a numerical primitive for calculating the chi-square distribution function.
 
@@ -127,22 +127,22 @@ This laboratory work investigates the statistical properties of stationary Gauss
 
 The process is characterized by the covariance function:
 
-\[
+$$
 R(t)=D e^{-\alpha |t|}
 \left(
 \cos(\beta t)-\frac{\alpha}{\beta}\sin(\beta |t|)
 \right)
-\]
+$$
 
 The discrete-time process is generated using an exact AR(2) representation.
 
 **Parameters**
 
-- \(D=2\)
-- \(\alpha=0.4\)
-- \(\beta=1.2\)
-- \(\Delta=1\)
-- \(n=150\)
+- $D=2$
+- $\alpha=0.4$
+- $\beta=1.2$
+- $\Delta=1$
+- $n=150$
 
 **Technologies**
 
@@ -171,23 +171,23 @@ This laboratory work continues the investigation of stationary random processes 
 **Task 2 — Random Walk Simulation**
 
 - Generate random walk trajectories using the inverse transform method.
-- Model random increments taking values from \(\{-\delta,0,\delta\}\).
+- Model random increments taking values from $\{-\delta,0,\delta\}$.
 - Simulate multiple independent trajectories.
 - Investigate the relationship between the random walk and the Wiener process.
 - Analyze the theoretical variance growth:
 
-\[
+$$
 \operatorname{Var}(X(t))\approx b^2t
-\]
+$$
 
 **Simulation Parameters**
 
-- Time step: \(\Delta=0.01\)
-- Diffusion coefficient: \(b=1\)
-- Drift coefficient: \(a=0\)
-- Increment magnitude: \(\delta=0.1\)
-- Number of steps: \(N=1000\)
-- Total simulation time: \(T=10\)
+- Time step: $\Delta=0.01$
+- Diffusion coefficient: $b=1$
+- Drift coefficient: $a=0$
+- Increment magnitude: $\delta=0.1$
+- Number of steps: $N=1000$
+- Total simulation time: $T=10$
 
 The random walk is simulated using five trajectories, with additional trajectories generated for variance analysis.
 
