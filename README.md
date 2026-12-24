@@ -23,7 +23,7 @@ This repository is a **comprehensive collection of academic projects, lab works,
 
 ## 📁 Repository Structure
 
-```
+```text
 BSU/
 ├── Year1/
 ├── Year2/
@@ -123,7 +123,6 @@ A classic **Pac-Man 2D game** implemented in **C++17 + Qt**.
 * Randomly moving ghosts with constrained AI
 * Qt Graphics View Framework
 
-
 ---
 
 ## 📝 Key Projects / Colloquiums
@@ -131,6 +130,8 @@ A classic **Pac-Man 2D game** implemented in **C++17 + Qt**.
 * Industrial-grade REST API (Colloquium 2) with fault tolerance
 * Operating Systems labs with process/thread management and IPC
 * Algorithms and data structures challenges from IRunner
+* Numerical methods implementations
+* Cross-platform Qt applications
 * Summer Practice: Pac-Man Qt Game
 
 ---
@@ -145,11 +146,12 @@ A classic **Pac-Man 2D game** implemented in **C++17 + Qt**.
 
 ## 🔧 Development Environment
 
-* **C++:** Visual Studio 2026
+* **C++:** Visual Studio 2026, Visual Studio 2022, CLion
 * **Python:** PyCharm
 * **Java:** IntelliJ IDEA
+* **Cross-Platform Development:** Qt Creator, Qt 6
 * **Build Systems:** CMake, QMake
-* **Testing Frameworks:** Google Test, PyTest, Boost.Test, Catch2
+* **Testing Frameworks:** Google Test, PyTest, Boost.Test, Catch2, Qt Test
 * **Additional Tools:** Docker, Redis, Celery, Prometheus, REST APIs
 
 ---
@@ -157,8 +159,9 @@ A classic **Pac-Man 2D game** implemented in **C++17 + Qt**.
 ## 🎯 Purpose
 
 * Archive of university coursework
-* Demonstrates industrial-grade programming skills
-* Reference for Operating Systems, Algorithms, and Industrial Programming
+* Demonstrates programming fundamentals and industrial-grade software development skills
+* Reference for numerical methods, algorithms, data structures, and operating systems
+* Showcases experience with C++, Java, Python, and Qt
 * Portfolio-ready for future employers in Systems / Backend engineering
 
 ---
