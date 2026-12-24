@@ -104,7 +104,7 @@ s_R(h) = \sqrt{\frac{1}{m-1} \sum_{k=1}^{m} \bigl(\tilde{R}_k(h) - \bar{R}(h)\bi
 $$
 
 $$
-\text{CI}_{95\%}(h) = \bar{R}(h) \pm 1.96 \cdot SE(h).
+\text{CI}_{95%}(h) = \bar{R}(h) \pm 1.96 \cdot SE(h).
 $$
 
 Plot (Fig. 1): Theoretical $R(h)$, ensemble mean $\bar{R}(h)$, and $95\%$ CI for $h = 0, \dots, 30$.
