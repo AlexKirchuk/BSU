@@ -39,7 +39,43 @@ BSU/
 
 ## 🧩 Year 1 – Foundations
 
-TBD...
+The first year focuses on **fundamental programming concepts, computational mathematics, and cross-platform software development**.
+
+### 📌 Fundamentals & Methodologies of Programming
+
+* Basic programming concepts and algorithm design
+* Numerical computations and series calculations
+* Arrays, sequences, and matrix processing
+* String manipulation and file processing
+* Object-oriented programming
+* Classes, constructors, and destructors
+* Operator overloading and exception handling
+* STL containers: `vector`, `list`, `deque`, and `stack`
+* Text and binary file operations
+* Language: C++20
+
+### 📌 Machine-Oriented Programming
+
+* Numerical methods and computational algorithms
+* Gaussian elimination
+* Tridiagonal matrix algorithm
+* Jacobi iterative method
+* Upper relaxation method
+* Matrix computations and numerical analysis
+* Language: C++
+
+### 📌 Development of Cross-Platform Applications
+
+* C++ and Qt fundamentals
+* STL and Qt containers
+* String processing with `QString`
+* Regular expressions (`std::regex`, `QRegularExpression`)
+* Object-oriented programming and graphical interfaces
+* Lists, stacks, and queues
+* Template classes and Qt Widgets
+* File processing and serialization
+* GUI development and unit testing
+* Technologies: C++17, Qt 6, Qt Creator, Qt Test
 
 ---
 
