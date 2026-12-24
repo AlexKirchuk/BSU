@@ -177,7 +177,7 @@ This laboratory work continues the investigation of stationary random processes 
 - Analyze the theoretical variance growth:
 
 $$
-\operatorname{Var}(X(t))\approx b^2t
+\mathrm{Var}(X(t)) \approx b^2 t
 $$
 
 **Simulation Parameters**
