@@ -1,135 +1,238 @@
-# Year 3 — Computer Science Projects Collection
-
-This directory contains a collection of **third-year university projects and laboratory works**, covering advanced areas of **Applied Mathematics**, **Computer Science**, and **Scientific Computing**.
-
-The projects focus on mathematical modeling, numerical methods, computational algorithms, and the practical application of theoretical concepts. All work is organized into independent modules with dedicated documentation and implementations.
-
----
+# Additional Chapters of Probability Theory — Lab Work Collection
 
 ## Overview
 
-The **Year 3** coursework consists of three major directions:
+This repository contains a collection of laboratory works completed as part of the **Additional Chapters of Probability Theory** course.
 
-- **Additional Chapters of Probability Theory** — statistical analysis, probabilistic modeling, and stochastic processes
-- **Computational Methods of Algebra** — numerical linear algebra and computational methods for solving algebraic problems
-- **Functional Analysis & Integral Equations** — functional analysis, fixed-point methods, and numerical solutions of integral equations
+The laboratory works focus on statistical analysis, probabilistic modeling, goodness-of-fit testing, Gaussian mixture distributions, stationary random processes, and random walk simulation.
 
-Each section combines mathematical theory with practical computational implementation and numerical experimentation.
-
----
-
-## 📁 Additional Chapters of Probability Theory
-
-A collection of **4 laboratory works** focused on probability theory, mathematical statistics, and stochastic process modeling.
-
-### Key Topics
-
-- Probability distributions and Gaussian mixture models
-- Descriptive statistics and statistical estimation
-- Kolmogorov–Smirnov and Pearson chi-square goodness-of-fit tests
-- Manual implementation of statistical algorithms
-- Stationary Gaussian random processes
-- Autoregressive models (AR(2))
-- Covariance analysis and ensemble estimation
-- Confidence intervals
-- Random walks and Wiener process simulation
-
-### Technologies
-
-- Python 3.8+
-- NumPy and SciPy
-- Matplotlib
-- Pandas and Seaborn
-- PyCharm
-
----
-
-## 📁 Computational Methods of Algebra
-
-A collection of **2 laboratory works** dedicated to numerical methods in linear algebra, solving systems of linear algebraic equations, and computing eigenvalues and eigenvectors.
-
-### Key Topics
-
-- Gaussian elimination with complete pivoting
-- Determinant and inverse matrix computation
-- Left Sweep (Thomas) algorithm for tridiagonal systems
-- Jacobi iterative method
-- Successive Over-Relaxation (SOR)
-- Matrix norms and condition numbers
-- Residual analysis and numerical accuracy
-- Krylov method for characteristic polynomial computation
-- Jacobi rotation method
-- Danilevsky method and Frobenius normal form
-- Power method and inverse iteration
-
-### Technologies
-
-- C++17+
-- C++ Standard Library
-- Microsoft Visual Studio 2026
-
-All numerical algorithms are implemented from scratch without external linear algebra or numerical solver libraries.
-
----
-
-## 📁 Functional Analysis & Integral Equations
-
-A collection of **2 laboratory works** focused on functional analysis and its applications to nonlinear equations and integral equations.
-
-### Key Topics
-
-- Banach fixed-point theorem
-- Metric and normed spaces
-- Contraction mappings and Lipschitz conditions
-- Successive approximations (Picard iteration)
-- A priori and a posteriori error estimates
-- Linear Fredholm integral equations of the second kind
-- Composite Simpson's rule
-- Convergence analysis in $C[a,b]$ and $L_2[a,b]$
-- Numerical solution verification and error analysis
-
-### Technologies
-
-- C++17+
-- C++ Standard Library
-- SFML 2.x
-- Microsoft Visual Studio 2026
-
-Numerical algorithms are implemented using the C++ Standard Library. SFML is used exclusively for graphical visualization of functions, approximations, and numerical errors.
+The implementations cover both the use of scientific Python libraries and the manual implementation of fundamental statistical algorithms.
 
 ---
 
 ## Development Environment
 
-- **C++ Development**: Microsoft Visual Studio 2026
-- **Python Development**: PyCharm
-- **Programming Languages**:
-  - C++17+
-  - Python 3.8+
-- **C++ Libraries**:
-  - C++ Standard Library
-  - SFML 2.x
-- **Python Libraries**:
+- **Programming Language:** Python 3.8+
+- **IDE:** PyCharm
+- **Libraries:**
   - NumPy
   - SciPy
   - Matplotlib
   - Pandas
   - Seaborn
+- **Standard Modules:** `math`, `random`
 
 ---
 
-## Purpose of This Repository
+## Laboratory Works
 
-This repository serves as:
+### Lab 1 — Statistical Goodness-of-Fit Tests
 
-- A **learning archive** of third-year coursework
-- A demonstration of **mathematical and computational programming skills**
-- A reference for **numerical methods and scientific computing**
-- A portfolio of **statistical modeling and algorithm implementation experience**
-- A foundation for further development in **applied mathematics, systems, and backend engineering**
+**Overview**
+
+This laboratory work focuses on generating random samples from probability distributions and testing their agreement with theoretical distribution models.
+
+**Main Tasks**
+
+- Generate samples from a normal distribution.
+- Generate samples from a mixture of two Gaussian distributions.
+- Calculate descriptive statistics.
+- Perform the Kolmogorov–Smirnov goodness-of-fit test.
+- Perform the Pearson chi-square goodness-of-fit test.
+- Automatically merge histogram intervals with expected frequencies below 5.
+- Compare empirical histograms with theoretical probability density functions.
+
+**Statistical Models**
+
+- Normal distribution with \(n=300\), \(\mu=0\), and \(\sigma^2=20\).
+- Gaussian mixture distribution with parameters:
+  - \(\mu_1=0\), \(\mu_2=6\)
+  - \(\sigma_1=1\), \(\sigma_2=0.5\)
+  - \(\varepsilon=0.45\)
+  - \(n=100\)
+
+The significance level used for hypothesis testing is \(\alpha=0.05\).
+
+**Technologies**
+
+- Python
+- NumPy
+- SciPy
+- Pandas
+- Matplotlib
+- Seaborn
+
+---
+
+### Lab 2 — Mixture of Two Gaussian Distributions (Manual Implementation)
+
+**Overview**
+
+This laboratory work revisits the analysis of a two-component Gaussian mixture, implementing the main statistical procedures manually rather than relying on high-level statistical libraries.
+
+**Main Tasks**
+
+- Generate normally distributed random variables using the Box–Muller transformation.
+- Construct a mixture of two Gaussian distributions.
+- Calculate descriptive statistics manually.
+- Implement the standard normal cumulative distribution function using the error function.
+- Implement the Kolmogorov–Smirnov test and approximate its p-value using an asymptotic series.
+- Implement the Pearson chi-square test with automatic merging of intervals.
+- Construct a histogram manually.
+
+**Implementation Details**
+
+The experiment uses the same Gaussian mixture parameters as Lab 1:
+
+- \(\mu_1=0\), \(\mu_2=6\)
+- \(\sigma_1=1\), \(\sigma_2=0.5\)
+- \(\varepsilon=0.45\)
+- \(n=100\)
+
+The core statistical algorithms are implemented using Python's standard library. The `scipy.special.gammainc` function is used only as a numerical primitive for calculating the chi-square distribution function.
+
+**Technologies**
+
+- Python
+- `math`
+- `random`
+- Matplotlib
+- SciPy (`scipy.special.gammainc`)
+
+---
+
+### Lab 3 — Stationary Gaussian Random Processes
+
+**Overview**
+
+This laboratory work investigates the statistical properties of stationary Gaussian random processes and compares their theoretical characteristics with empirical estimates.
+
+**Main Tasks**
+
+- Generate a stationary Gaussian random process using an exact discrete-time AR(2) representation.
+- Calculate descriptive statistics and sample covariance manually.
+- Analyze the sample distribution using:
+  - Histograms
+  - Box plots
+  - Q-Q plots
+- Perform statistical tests:
+  - Kolmogorov–Smirnov test
+  - Shapiro–Wilk test
+- Check sample homogeneity by splitting the realization into two parts.
+- Detect outliers using the Hampel method.
+- Analyze trends using moving averages and linear regression.
+- Compare theoretical and empirical covariance functions.
+
+**Theoretical Model**
+
+The process is characterized by the covariance function:
+
+\[
+R(t)=D e^{-\alpha |t|}
+\left(
+\cos(\beta t)-\frac{\alpha}{\beta}\sin(\beta |t|)
+\right)
+\]
+
+The discrete-time process is generated using an exact AR(2) representation.
+
+**Parameters**
+
+- \(D=2\)
+- \(\alpha=0.4\)
+- \(\beta=1.2\)
+- \(\Delta=1\)
+- \(n=150\)
+
+**Technologies**
+
+- Python
+- NumPy
+- Matplotlib
+- SciPy (`scipy.stats` for reference statistical tests)
+
+---
+
+### Lab 4 — Stationary Random Processes: Ensemble Analysis and Random Walk Simulation
+
+**Overview**
+
+This laboratory work continues the investigation of stationary random processes and introduces ensemble-based covariance estimation and random walk simulation.
+
+**Task 1 — Ensemble Covariance Analysis**
+
+- Generate 100 independent realizations of the stationary AR(2) process.
+- Calculate sample covariance functions for individual realizations.
+- Estimate the ensemble-average covariance function.
+- Calculate the standard deviation and standard error of covariance estimates.
+- Construct 95% confidence intervals.
+- Compare empirical covariance estimates with the theoretical covariance function.
+
+**Task 2 — Random Walk Simulation**
+
+- Generate random walk trajectories using the inverse transform method.
+- Model random increments taking values from \(\{-\delta,0,\delta\}\).
+- Simulate multiple independent trajectories.
+- Investigate the relationship between the random walk and the Wiener process.
+- Analyze the theoretical variance growth:
+
+\[
+\operatorname{Var}(X(t))\approx b^2t
+\]
+
+**Simulation Parameters**
+
+- Time step: \(\Delta=0.01\)
+- Diffusion coefficient: \(b=1\)
+- Drift coefficient: \(a=0\)
+- Increment magnitude: \(\delta=0.1\)
+- Number of steps: \(N=1000\)
+- Total simulation time: \(T=10\)
+
+The random walk is simulated using five trajectories, with additional trajectories generated for variance analysis.
+
+**Technologies**
+
+- Python
+- NumPy
+- Matplotlib
+- SciPy (`scipy.stats` for reference statistical procedures)
+
+---
+
+## Key Concepts
+
+- Probability distributions and Gaussian mixtures
+- Descriptive statistics and statistical estimation
+- Kolmogorov–Smirnov and Pearson chi-square tests
+- Manual implementation of statistical algorithms
+- Stationary Gaussian random processes
+- Autoregressive models (AR(2))
+- Theoretical and empirical covariance functions
+- Ensemble averaging and confidence intervals
+- Random walks and the Wiener process
+- Numerical simulation and statistical visualization
+
+---
+
+## Purpose
+
+The purpose of these laboratory works is to develop practical skills in probability theory, mathematical statistics, and stochastic process analysis.
+
+The assignments combine theoretical probability models with computational experiments, emphasizing both the application of scientific libraries and the understanding of the underlying mathematical algorithms through manual implementation.
+
+---
+
+## Reference
+
+Kharin, Y. S. et al. *Computer Data Analysis. Statistical Models and Methods.* — Minsk: Belarusian State University, 2025.
+
+[BSU Electronic Library](https://elib.bsu.by/handle/123456789/341249)
 
 ---
 
 ## License
 
-Educational projects developed during **Year 3** of the Applied Mathematics and Computer Science curriculum at Belarusian State University (BSU).
+This repository contains educational projects developed as part of the **Additional Chapters of Probability Theory** course at Belarusian State University (BSU).
+
+The materials are intended for educational and portfolio purposes.
