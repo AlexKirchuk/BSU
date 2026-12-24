@@ -31,6 +31,7 @@ BSU/
 ├── Year2/
 ├── Year3/
 ├── Summer Practice/
+├── Term Project/
 └── CV/
 ```
 
@@ -175,6 +176,42 @@ A classic **Pac-Man 2D game** implemented in **C++17 + Qt**.
 
 ---
 
+## 📝 Term Project – Online Models with Guaranteed Coverage
+
+A machine learning project focused on **online regression models and adaptive prediction intervals with a target coverage level**.
+
+The project explores how prediction intervals can be maintained when data arrives sequentially and the underlying data distribution changes over time.
+
+### Key Features
+
+- Online linear regression using `SGDRegressor`
+- Sequential model updates with `partial_fit`
+- Prediction intervals based on nonconformity scores
+- Sliding Window calibration
+- Adaptive Conformal Inference (ACI)
+- Dynamic calibration and coverage monitoring
+- Evaluation of prediction accuracy and interval width
+- Experimental comparison of calibration strategies
+
+### Experimental Scenarios
+
+- **Stationary Data** – constant underlying data distribution
+- **Changing Variance** – gradually increasing noise variance
+- **Concept Drift** – changes in the underlying regression relationship
+
+### Evaluation Metrics
+
+- Empirical prediction interval coverage
+- Average prediction interval width
+- Mean Absolute Error (MAE)
+- Coverage recovery time after distribution changes
+
+### Technologies
+
+Python, NumPy, Scikit-learn, Matplotlib, CSV
+
+---
+
 ## 📝 Key Projects / Colloquiums
 
 - Industrial-grade REST API (Colloquium 2) with fault tolerance
@@ -185,6 +222,7 @@ A classic **Pac-Man 2D game** implemented in **C++17 + Qt**.
 - Functional analysis and integral equation solvers
 - Cross-platform Qt applications
 - Summer Practice: Pac-Man Qt Game
+- Term Project: Online Models with Guaranteed Coverage
 
 ---
 
