@@ -1,54 +1,54 @@
 # Year 3 — Computer Science Projects Collection
 
-## Overview
+This directory contains a collection of **third-year university projects and laboratory works**, covering advanced areas of **Applied Mathematics**, **Computer Science**, and **Scientific Computing**.
 
-This repository contains a collection of laboratory works and academic projects completed during the **third year of study** at **Belarusian State University (BSU), Faculty of Applied Mathematics and Computer Science (FAMCS)**.
-
-The repository covers advanced topics in probability theory, computational algebra, and functional analysis. It combines mathematical foundations with practical implementations in Python and C++.
+The projects focus on mathematical modeling, numerical methods, computational algorithms, and the practical application of theoretical concepts. All work is organized into independent modules with dedicated documentation and implementations.
 
 ---
 
-## 📚 Disciplines
+## Overview
 
-### 1. Additional Chapters of Probability Theory
+The **Year 3** coursework consists of three major directions:
 
-**Overview**
+- **Additional Chapters of Probability Theory** — statistical analysis, probabilistic modeling, and stochastic processes
+- **Computational Methods of Algebra** — numerical linear algebra and computational methods for solving algebraic problems
+- **Functional Analysis & Integral Equations** — functional analysis, fixed-point methods, and numerical solutions of integral equations
 
-This discipline focuses on advanced probability theory, mathematical statistics, and stochastic processes through computational experiments and statistical modeling.
+Each section combines mathematical theory with practical computational implementation and numerical experimentation.
 
-**Key Topics**
+---
+
+## 📁 Additional Chapters of Probability Theory
+
+A collection of **4 laboratory works** focused on probability theory, mathematical statistics, and stochastic process modeling.
+
+### Key Topics
 
 - Probability distributions and Gaussian mixture models
 - Descriptive statistics and statistical estimation
-- Goodness-of-fit tests:
-  - Kolmogorov–Smirnov test
-  - Pearson chi-square test
+- Kolmogorov–Smirnov and Pearson chi-square goodness-of-fit tests
 - Manual implementation of statistical algorithms
 - Stationary Gaussian random processes
 - Autoregressive models (AR(2))
-- Theoretical and empirical covariance functions
-- Ensemble analysis and confidence intervals
+- Covariance analysis and ensemble estimation
+- Confidence intervals
 - Random walks and Wiener process simulation
 
-**Technologies**
+### Technologies
 
 - Python 3.8+
-- NumPy
-- SciPy
+- NumPy and SciPy
 - Matplotlib
-- Pandas
-- Seaborn
+- Pandas and Seaborn
 - PyCharm
 
 ---
 
-### 2. Computational Methods of Algebra
+## 📁 Computational Methods of Algebra
 
-**Overview**
+A collection of **2 laboratory works** dedicated to numerical methods in linear algebra, solving systems of linear algebraic equations, and computing eigenvalues and eigenvectors.
 
-This discipline focuses on numerical methods for solving systems of linear algebraic equations and computing eigenvalues and eigenvectors.
-
-**Key Topics**
+### Key Topics
 
 - Gaussian elimination with complete pivoting
 - Determinant and inverse matrix computation
@@ -58,11 +58,11 @@ This discipline focuses on numerical methods for solving systems of linear algeb
 - Matrix norms and condition numbers
 - Residual analysis and numerical accuracy
 - Krylov method for characteristic polynomial computation
-- Jacobi rotation method for eigenvalue problems
+- Jacobi rotation method
 - Danilevsky method and Frobenius normal form
 - Power method and inverse iteration
 
-**Technologies**
+### Technologies
 
 - C++17+
 - C++ Standard Library
@@ -72,13 +72,11 @@ All numerical algorithms are implemented from scratch without external linear al
 
 ---
 
-### 3. Functional Analysis & Integral Equations
+## 📁 Functional Analysis & Integral Equations
 
-**Overview**
+A collection of **2 laboratory works** focused on functional analysis and its applications to nonlinear equations and integral equations.
 
-This discipline explores fundamental concepts of functional analysis and their application to numerical methods for solving nonlinear equations and integral equations.
-
-**Key Topics**
+### Key Topics
 
 - Banach fixed-point theorem
 - Metric and normed spaces
@@ -86,11 +84,11 @@ This discipline explores fundamental concepts of functional analysis and their a
 - Successive approximations (Picard iteration)
 - A priori and a posteriori error estimates
 - Linear Fredholm integral equations of the second kind
-- Numerical integration using the composite Simpson's rule
+- Composite Simpson's rule
 - Convergence analysis in $C[a,b]$ and $L_2[a,b]$
 - Numerical solution verification and error analysis
 
-**Technologies**
+### Technologies
 
 - C++17+
 - C++ Standard Library
@@ -101,28 +99,37 @@ Numerical algorithms are implemented using the C++ Standard Library. SFML is use
 
 ---
 
-## 🛠️ Development Environment
+## Development Environment
 
-| Category | Technologies |
-|---|---|
-| Programming Languages | C++17+, Python 3.8+ |
-| IDEs | Microsoft Visual Studio 2026, PyCharm |
-| C++ Libraries | C++ Standard Library, SFML 2.x |
-| Python Libraries | NumPy, SciPy, Matplotlib, Pandas, Seaborn |
-| Numerical Methods | Statistical Analysis, Linear Algebra, Numerical Integration, Iterative Methods |
+- **C++ Development**: Microsoft Visual Studio 2026
+- **Python Development**: PyCharm
+- **Programming Languages**:
+  - C++17+
+  - Python 3.8+
+- **C++ Libraries**:
+  - C++ Standard Library
+  - SFML 2.x
+- **Python Libraries**:
+  - NumPy
+  - SciPy
+  - Matplotlib
+  - Pandas
+  - Seaborn
 
 ---
 
-## 🎯 Purpose
+## Purpose of This Repository
 
-The purpose of this repository is to document academic progress and demonstrate the practical application of mathematical and computational methods.
+This repository serves as:
 
-The laboratory works combine theoretical concepts with independent algorithm implementation, numerical experiments, statistical analysis, and graphical visualization.
+- A **learning archive** of third-year coursework
+- A demonstration of **mathematical and computational programming skills**
+- A reference for **numerical methods and scientific computing**
+- A portfolio of **statistical modeling and algorithm implementation experience**
+- A foundation for further development in **applied mathematics, systems, and backend engineering**
 
 ---
 
-## 📄 License
+## License
 
-This repository contains educational projects developed as part of the **third-year curriculum** at Belarusian State University (BSU).
-
-The materials are intended for educational and portfolio purposes.
+Educational projects developed during **Year 3** of the Applied Mathematics and Computer Science curriculum at Belarusian State University (BSU).
